@@ -1,0 +1,197 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+/* BODY */
+
+body {
+  background: #f5fce8;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+/* HEADER */
+
+.head {
+  background: goldenrod;
+  text-align: center;
+  padding: 25px;
+  font-size: 25px;
+}
+
+
+/* NAVIGATION */
+
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 15px;
+  background: #dff8ff;
+}
+
+.link {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+
+.link:hover {
+  color: green;
+}
+
+
+/* DONATE BUTTON */
+
+.donate-btn {
+  background: green;
+  border: none;
+  padding: 6px 15px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.donate-btn:hover {
+  opacity: 0.7;
+  border: solid 1px red;
+}
+
+
+/* TEXT CONTENT */
+
+.words {
+  max-width: 900px;
+  margin: auto;
+  padding: 25px;
+  text-align: center;
+  font-size: 17px;
+}
+
+
+/* JOIN BUTTON */
+
+.container {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+
+.join-us-button {
+  background: #95bbdb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.join-link {
+  text-decoration: none;
+  color: white;
+}
+
+.join-us-button:hover {
+  border: solid 1px red;
+}
+
+
+/* MISSION SECTIONS */
+
+.middle {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 30px;
+}
+
+.middle-sections {
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.our-mission {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+
+/* IMAGES */
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  padding: 10px;
+}
+
+.photos {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+/* FOOTER */
+
+.footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* WHATSAPP FLOAT */
+
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:768px) {
+
+  .head {
+    font-size: 24px;
+  }
+
+  .nav {
+    flex-direction: column;
+  }
+
+  .middle {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .words {
+    padding: 15px;
+  }
+
+}

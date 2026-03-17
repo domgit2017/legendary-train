@@ -1,0 +1,122 @@
+/* GENERAL */
+
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f5fce8;
+}
+
+
+/* HEADER */
+
+.header {
+  background: goldenrod;
+  text-align: center;
+  padding: 25px;
+  font-size: 8px;
+}
+
+
+/* NAVIGATION */
+
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 15px;
+  background: #dff8ff;
+}
+
+.link {
+  text-decoration: none;
+  color: black;
+}
+
+.link:hover {
+  color: green;
+}
+
+
+/* DONATE BUTTON */
+
+.donate-btn {
+  background: green;
+  border: none;
+  padding: 6px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.donate-btn:hover {
+  opacity: 0.7;
+  border: solid 1px red;
+}
+
+.join-link {
+  text-decoration: none;
+  color: black;
+}
+
+
+/* IMAGE GALLERY */
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  padding: 10px;
+}
+
+.photos {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+
+/* VISION SECTION */
+
+.middle {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 25px;
+}
+
+.vision-box {
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 350px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.vision-box h2 {
+  color: rgb(245, 94, 94);
+}
+
+
+/* FOOTER */
+
+.footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* WHATSAPP FLOAT */
+
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}

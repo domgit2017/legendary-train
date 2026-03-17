@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Partnerships and Involvements</title>
+  <link rel="stylesheet" href="css/partnerships-styles.css">
+</head>
+
+<body>
+
+  <div class="header">
+
+    <div class="h1">
+      Partnerships and involvements
+    </div>
+  </div>
+
+  <div class="nav">
+    <a class="link" href="index.html">Home</a>
+
+    <button class="donate-button" onclick="showMpesa()">Donate</button>
+
+    <script>
+      function showMpesa() {
+        alert("Send your donation via M-Pesa:\nPaybill: 522522\nAccount: 1350150231\nHoly Trinity");
+      }
+    </script>
+
+
+  </div>
+
+  <!-- IMAGES -->
+
+  <hr>
+
+  <!-- PARTNERSHIP SECTIONS -->
+
+  <div class="middle">
+
+    <div class="visions">
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.22.05.jpeg" onclick="expandImage(this)">
+      </div>
+
+      <p><b>Prayer Partnership</b></p>
+
+      <p>
+        Pray regularly for the ministry, leaders, missionaries, and mission fields.
+        Join prayer meetings, fasting days and prayer chains.
+      </p>
+
+      <p class="vision-subheads">IMPACT</p>
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-13 at 14.16.09.jpeg" onclick="expandImage(this)">
+      </div>
+
+      <p>Spiritual strength and divine direction for mission work.</p>
+    </div>
+
+    <div class="visions">
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.25.13.jpeg" onclick="expandImage(this)">
+      </div>
+
+      <p><b>Financial Partnership</b></p>
+
+      <p>
+        Provide monthly or one-time financial support.
+        Sponsor mission programs or leadership training.
+      </p>
+
+      <p class="vision-subheads">IMPACT</p>
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-13 at 14.16.10.jpeg" onclick="expandImage(this)">
+      </div>
+
+
+      <p>Sustains and expands mission activities.</p>
+    </div>
+
+    <div class="visions">
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.22.08.jpeg" onclick="expandImage(this)">
+      </div>
+
+      <p><b>Leadership and Training Support</b></p>
+
+      <p>
+        Provide trainers, teachers and mentors.
+        Support leadership development programs.
+      </p>
+
+      <p class="vision-subheads">IMPACT</p>
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.22.05.jpeg" onclick="expandImage(this)">
+      </div>
+
+      <p>Well-equipped leaders and missionaries. Individuals are not merely passionate; they are biblically grounded. They are also emotionally resilient, and culturally adaptable.</p>
+    </div>
+
+    <div class="visions">
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-13 at 14.16.11.jpeg" onclick="expandImage(this)">
+      </div>
+
+      <p><b>Missionary Support and Sending</b></p>
+
+      <p>
+        Send missionaries through the mission,
+        provide care and encouragement.
+      </p>
+
+      <p class="vision-subheads">IMPACT</p>
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-13 at 14.16.10 (1).jpeg" onclick="expandImage(this)">
+      </div>
+
+      <p>Effective and sustainable mission service. Our sustainable missions prioritize capacity building, local
+        leadership, and community ownership to ensure that projects continue to flourish after external support ends.
+      </p>
+    </div>
+
+
+    <div class="visions">
+
+      <div></div>
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.25.14.jpeg" onclick="expandImage(this)">
+      </div>
+
+      <p><b>Advocacy and Networking</b></p>
+
+      <p>
+        Promote the ministry through churches and events.
+        Serve as a mission ambassador in your community.
+      </p>
+
+      <p class="vision-subheads">IMPACT</p>
+
+      <div class="images">
+        <img class="photos" src="images/WhatsApp Image 2026-03-11 at 08.32.07.jpeg" onclick="expandImage(this)">
+      </div>
+
+      <p>Wider reach and stronger mission networks.</p>
+    </div>
+
+  </div>
+
+
+
+  <hr style="background:red">
+
+  <!-- FOOTER -->
+
+  <div class="footer">
+
+    <p>
+      We invite partnerships between churches for joint mission work through
+      short-term mission and outreach programs.
+    </p>
+
+    <p><b>Our Partnership Belief</b></p>
+
+    <p>
+      We believe partnership is a shared calling.
+      As we work together in prayer, support and service,
+      we can reach nations, raise leaders and send missionaries.
+    </p>
+
+    <hr style="background:rgb(151,164,6)">
+
+    <p>© 2026 Holy Trinity International Mission. All Rights Reserved</p>
+
+  </div>
+
+  <!-- WHATSAPP FLOAT -->
+  <a class="whatsapp-float" href="https://wa.me/254782729130" target="_blank">
+    Chat With Us
+  </a>
+
+  <div id="imageModal" class="modal" onclick="closeModal()">
+    <img class="modal-content" id="expandedImg">
+  </div>
+
+  <script>
+
+    function expandImage(img) {
+
+      var modal = document.getElementById("imageModal");
+      var modalImg = document.getElementById("expandedImg");
+
+      modal.style.display = "flex";
+      modalImg.src = img.src;
+
+    }
+
+    function closeModal() {
+      document.getElementById("imageModal").style.display = "none";
+    }
+
+  </script>
+
+</body>
+
+</html>
+```
